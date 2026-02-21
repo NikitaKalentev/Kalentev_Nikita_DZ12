@@ -1,0 +1,101 @@
+============================================================
+ОТЧЕТ О ФОРЕНЗИКЕ
+Файл: data/dhcp.pcapng
+============================================================
+
+1. DNS-ЗАПРОСЫ:
+------------------------------
+DNS запросы не обнаружены
+
+
+2. HTTP-ЗАПРОСЫ:
+------------------------------
+HTTP запросы не обнаружены
+
+
+3. DHCP-СОБЫТИЯ:
+------------------------------
+Encapsulation type: Ethernet (1)
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    Type: IPv4 (0x0800)
+    Message type: Boot Request (1)
+    Hardware type: Ethernet (0x01)
+    Client IP address: 0.0.0.0
+    Your (client) IP address: 0.0.0.0
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: GrandstreamN_01:fc:42 (00:0b:82:01:fc:42)
+    Client hardware address padding: 00000000000000000000
+    Option: (53) DHCP Message Type (Discover)
+    Option: (61) Client identifier
+        Hardware type: Ethernet (0x01)
+        Client MAC address: GrandstreamN_01:fc:42 (00:0b:82:01:fc:42)
+    Option: (50) Requested IP Address (0.0.0.0)
+        Requested IP Address: 0.0.0.0
+    Encapsulation type: Ethernet (1)
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    Type: IPv4 (0x0800)
+    Message type: Boot Reply (2)
+    Hardware type: Ethernet (0x01)
+    Client IP address: 0.0.0.0
+    Your (client) IP address: 192.168.0.10
+    Next server IP address: 192.168.0.1
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: GrandstreamN_01:fc:42 (00:0b:82:01:fc:42)
+    Client hardware address padding: 00000000000000000000
+    Option: (53) DHCP Message Type (Offer)
+    Option: (51) IP Address Lease Time
+        IP Address Lease Time: 1 hour (3600)
+    Encapsulation type: Ethernet (1)
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    Type: IPv4 (0x0800)
+    Message type: Boot Request (1)
+    Hardware type: Ethernet (0x01)
+    Client IP address: 0.0.0.0
+    Your (client) IP address: 0.0.0.0
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: GrandstreamN_01:fc:42 (00:0b:82:01:fc:42)
+    Client hardware address padding: 00000000000000000000
+    Option: (53) DHCP Message Type (Request)
+    Option: (61) Client identifier
+        Hardware type: Ethernet (0x01)
+        Client MAC address: GrandstreamN_01:fc:42 (00:0b:82:01:fc:42)
+    Option: (50) Requested IP Address (192.168.0.10)
+        Requested IP Address: 192.168.0.10
+    Encapsulation type: Ethernet (1)
+    [Protocols in frame: eth:ethertype:ip:udp:dhcp]
+    Type: IPv4 (0x0800)
+    Message type: Boot Reply (2)
+    Hardware type: Ethernet (0x01)
+    Client IP address: 0.0.0.0
+    Your (client) IP address: 192.168.0.10
+    Next server IP address: 0.0.0.0
+    Relay agent IP address: 0.0.0.0
+    Client MAC address: GrandstreamN_01:fc:42 (00:0b:82:01:fc:42)
+    Client hardware address padding: 00000000000000000000
+    Option: (53) DHCP Message Type (ACK)
+    Option: (51) IP Address Lease Time
+        IP Address Lease Time: 1 hour (3600)
+
+Статистика DHCP:
+  Boot Request: 2
+  Boot Reply: 2
+
+Найденные IP адреса:
+  0.0.0.0: 15 раз
+  192.168.0.10: 4 раз
+  192.168.0.1: 1 раз
+
+4. СТАТИСТИКА ПРОТОКОЛОВ:
+------------------------------
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+frame                                    frames:4 bytes:1312
+  eth                                    frames:4 bytes:1312
+    ip                                   frames:4 bytes:1312
+      udp                                frames:4 bytes:1312
+        dhcp                             frames:4 bytes:1312
+===================================================================
